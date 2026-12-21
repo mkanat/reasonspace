@@ -2,7 +2,8 @@ module
 
 import ReasonSpace.Consequences.Decisions.Certificates
 import ReasonSpace.Consequences.Constructions.Creation
-import ReasonSpace.Consequences.Constructions.Dimensions
+import ReasonSpace.Consequences.Constructions.Steps
+import ReasonSpace.Consequences.Decisions.SimpleQuestions
 import ReasonSpace.Independence.Criteria
 
 /-! Check the meanings of the predicates used in the theorem statements.
@@ -45,6 +46,58 @@ example (n : ℕ) : Continues (n+1) s ↔
 -- The two tie decisions in the midpoint test (§33).
 example : s.tie a x y ↔ s.r a x y ∧ s.r a y x := Iff.rfl
 example : s.M x a y ↔ s.tie a x y ∧ s.tie x a (pair x y) := Iff.rfl
+end
+
+-- §34. The plan reads a description and the current names of its leaves.
+-- Its target is fixed for every drawing before the scan takes any branch.
+section
+open ReasonSpace FiniteSearch
+variable {I J V : Type} [Fintype I] [Fintype J] [DecidableEq J]
+  [NormedAddCommGroup V] [InnerProductSpace ℝ V]
+
+example (t : Term I) (f : I → J) (p : J → V) :
+    Certified p (t.eval (.pair .bisect) (fun i => .leaf (f i))) (mark (p ∘ f) (weights t)) :=
+  mark_plan t f p
+
+-- A matching pair of bits alone would allow returning arbitrary repeated
+-- labels chosen according to the answer. Require all three original marks.
+example (d : Display.{0} V) {u x y : W d.labels} (q : Ask u x y) :
+    ∃ (e : Display.{0} V) (_ : d.History e) (i j k : e.labels),
+      e.drawing i = mark d.drawing u ∧
+      e.drawing j = mark d.drawing x ∧
+      e.drawing k = mark d.drawing y ∧
+      (d.decisions.r u x y ↔ Display.comparePoints e.decisions i j k) ∧
+      (d.decisions.r u y x ↔ Display.comparePoints e.decisions i k j) :=
+  d.recover_question q
+
+example (s : Laws I) {u x y : W I} (q : Ask u x y) :
+    ∃ (e : Display.{0} s.model.space) (_ : s.display.History e) (i j k : e.labels),
+      e.drawing i = mark s.point u ∧
+      e.drawing j = mark s.point x ∧
+      e.drawing k = mark s.point y ∧
+      (s.r u x y ↔ Display.comparePoints e.decisions i j k) ∧
+      (s.r u y x ↔ Display.comparePoints e.decisions i k j) :=
+  s.recover q
+
+-- Only a comparison of three distinct individuals may consult the answers.
+open scoped Classical in
+example (s : Laws I) (i j k : I) :
+    Display.comparePoints s i j k ↔
+      if i = j ∨ j = k then True else if i = k then False else s.r (atom i) (atom j) (atom k) :=
+  Iff.rfl
+
+-- §34.1. Check both directions of each permitted comparison.
+example (s t : Laws I) : SameSimple s t ↔
+    ∀ i j k : I, i ≠ j → i ≠ k → j ≠ k →
+      (s.r (atom i) (atom j) (atom k) ↔ t.r (atom i) (atom j) (atom k)) ∧
+      (s.r (atom i) (atom j) (two i k) ↔ t.r (atom i) (atom j) (two i k)) ∧
+      (s.r (atom i) (two i k) (atom j) ↔ t.r (atom i) (two i k) (atom j)) := Iff.rfl
+
+example : ∃ s t r : Laws (Fin 4), SameSimple s t ∧ SameSimple t r ∧
+    s.favors (two 0 2) (two 1 2) (two 0 3) ∧
+    t.tie (two 0 2) (two 1 2) (two 0 3) ∧
+    r.favors (two 0 2) (two 0 3) (two 1 2) :=
+  SimpleQuestions.three_answers
 end
 
 -- The dimensional ladder (§42). The last frame has exactly the requested rank, and

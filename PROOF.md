@@ -193,7 +193,7 @@ outside the Lean theorem statements.
 [ReasonSpace.Paper.Laws.shape]: ReasonSpace/Consequences/Decisions/Model.lean#L85
 [ReasonSpace.Paper.Laws.sign_add]: ReasonSpace/Representation/Comparison/Addition.lean#L61
 [ReasonSpace.Paper.Laws.sign_iff_slot]: ReasonSpace/Representation/Comparison/LocalSign.lean#L37
-[ReasonSpace.Paper.Laws.third_possible]: ReasonSpace/Consequences/Constructions/Steps.lean#L189
+[ReasonSpace.Paper.Laws.third_possible]: ReasonSpace/Consequences/Constructions/Steps.lean#L192
 [ReasonSpace.Paper.Laws.toLaws_rules]: ReasonSpace/Foundations/Encoding.lean#L175
 [ReasonSpace.Paper.Laws]: ReasonSpace/Foundations/Questions.lean#L143
 [ReasonSpace.Paper.Permitted]: ReasonSpace/Language/Comparisons.lean#L21

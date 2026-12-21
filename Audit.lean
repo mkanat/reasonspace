@@ -27,6 +27,7 @@ import all ReasonSpace.Consequences.Decisions.RationalWitness
 import all ReasonSpace.Consequences.Decisions.Ratios
 import all ReasonSpace.Consequences.Decisions.Records
 import all ReasonSpace.Consequences.Decisions.Rigidity
+import all ReasonSpace.Consequences.Decisions.SimpleQuestions
 import all ReasonSpace.Consequences.Geometry.Axes
 import all ReasonSpace.Consequences.Geometry.Between
 import all ReasonSpace.Consequences.Geometry.CommonNotions
@@ -258,7 +259,9 @@ run_cmd do
       ``Paper.rules_of_drawing, ``Paper.Rules.answers_toLaws, ``Paper.Laws.toLaws_rules,
       ``Paper.Laws.representation, ``Paper.ofDrawing, ``Paper.converse,
       ``Paper.certificate, ``Paper.Laws.continues, ``Paper.Cross.square,
-      ``Paper.Laws.third_possible, ``Paper.Frame.ladder, ``Paper.Independence.independent] do
+      ``Paper.Display.recover_question, ``Paper.Laws.recover, ``Paper.FiniteSearch.mark_plan,
+      ``Paper.SimpleQuestions.three_answers, ``Paper.Laws.third_possible,
+      ``Paper.Frame.ladder, ``Paper.Independence.independent] do
     unless checked.contains name do throwError "Axiom scan missed {name}"
   logInfo m!"Checked {checked.size} declarations in ReasonSpace modules against the standard Lean foundations."
 

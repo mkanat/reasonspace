@@ -85,10 +85,13 @@ theorem narrow_third (r : RepresentsAll p s) (at' : a ≠ t) (tb : t ≠ b) (tm 
 end Thirds
 variable {I : Type u} [Fintype I] (s : Laws I) {a b t m : I}
 
-/-- §34. Both answers to a permissible question are recovered by comparing three individual labels
-after a finite history. -/
+/-- §34. A finite history supplies an individual at each of the three marks.
+Comparing those labels recovers both bits of the original answer. -/
 theorem Laws.recover {z x y : W I} (j : Ask z x y) :
     ∃ (e : Display.{u} s.model.space) (_ : s.display.History e) (i k l : e.labels),
+      e.drawing i = mark s.point z ∧
+      e.drawing k = mark s.point x ∧
+      e.drawing l = mark s.point y ∧
       (s.r z x y ↔ Display.comparePoints e.decisions i k l) ∧
       (s.r z y x ↔ Display.comparePoints e.decisions i l k) :=
   s.display.recover_question j

@@ -120,7 +120,9 @@ Unoccupied midpoint	ReasonSpace.Paper.Laws.fresh
 finite continuation	ReasonSpace.Paper.Laws.continues
 starting with no labels	ReasonSpace.Paper.from_empty
 incompatible request	ReasonSpace.Paper.Laws.incompatible
+Collection plans	ReasonSpace.Paper.FiniteSearch.mark_plan
 recovering a comparison	ReasonSpace.Paper.Laws.recover
+four-label counterexample	ReasonSpace.Paper.SimpleQuestions.three_answers
 addition cost	ReasonSpace.Paper.FiniteSearch.Recipe.add_size
 binary bound	ReasonSpace.Paper.FiniteSearch.Recipe.whole_size
 signed ruler bound	ReasonSpace.Paper.FiniteSearch.Recipe.ruler_size
