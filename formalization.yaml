@@ -1,0 +1,101 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+
+project:
+  name: Euclidean representation from similarity comparisons
+  description: >-
+    When can judgments of similarity be represented exactly by Euclidean
+    distances? Start with finitely many labels and form descriptions by
+    joining two descriptions at a time, with no bound on depth. An answer
+    says whether one alternative is at least as similar to a subject as
+    another. We give necessary and sufficient rules on these answers for
+    an injective placement of the labels in a real inner product space
+    of dimension at most the number of labels minus one, truncated at zero.
+    Joins are interpreted as midpoints. The placement reproduces every
+    permitted comparison, including ties. We also give an explicit rule
+    that uses the answers to order all pairs of labels, even pairs with
+    no common endpoint. This total preorder agrees with the distance
+    comparisons in every representing placement. The hypotheses specify
+    local comparisons and their consistency laws without supplying a
+    metric, a dimension, or a global ordering of pairs.
+  authors: [Max Kanat-Alexander]
+  responsible_maintainers: [Max Kanat-Alexander]
+  license: Apache-2.0
+
+sources:
+  - title: Space From Reason Alone — Mathematical formalization
+    id: https://github.com/mkanat/axioms/blob/main/space/formalized.md
+    type: paper
+    relationship: formalizes
+    location: "§§3, 8–10, 13–28 and 31"
+    license: CC-BY-4.0
+    note: >-
+      Written by GPT-6.3 Astra under the direction of Max Kanat-Alexander.
+      T1 gives the representation theorem. Sections 21 and 28 explain
+      the common order and comparisons of disjoint pairs.
+  - title: Space From Reason Alone
+    authors: [Max Kanat-Alexander]
+    id: https://github.com/mkanat/axioms/blob/main/space/space_from_reason_alone.md
+    type: paper
+    relationship: background
+    license: CC-BY-4.0
+    note: Introduces the motivating questions and the laws of comparison.
+
+classification:
+  arxiv: [math.MG]
+  msc2020: [51K05, 51M05]
+
+status:
+  scope: >-
+    The two compared theorems cover Euclidean representation and the
+    induced order on label pairs. The library also studies uniqueness,
+    finite records, constructions and independence. Those further results
+    are outside this comparison.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  main_results:
+    - declaration: ReasonSpace.Paper.representationIff
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: ReasonSpace.Paper.globalOrder
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6.3 Astra]
+      tool_setup: Mathematical development and exposition under human direction.
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: Lean 4, Mathlib, Lake and project-specific audits.
+      prompting_notes: >-
+        Assistance with the Lean development, migration to the module system,
+        preparation of the Challenge and Solution, proof of the global order
+        statement and drafting of the submission metadata.
+  notes: >-
+    Max Kanat-Alexander directed the project. The informal paper identifies
+    a few sections written with AI assistance. The mathematical companion
+    credits GPT-6.3 Astra. Agent assistance included writing and checking
+    Lean proofs.
+
+fidelity:
+  divergences: >-
+    The Challenge uses binary descriptions modulo the specified regrouping
+    rules. The proof translates descriptions into lists of shares. The
+    global order theorem states the consequence for pairs of original labels
+    and proves it using representation. It does not assert that local
+    totality or local transitivity follows without the corresponding rules.
+
+review:
+  status: self-assessed
+  notes: >-
+    Max Kanat-Alexander scanned the Lean code and the mathematical
+    formalization (formalized.md) for obvious errors. This was a preliminary
+    review. Lean checks the proofs, and lake test audits assumptions,
+    conclusions, dependencies and proof-index coverage in the library.

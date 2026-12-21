@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Theorem
+module
+
+public import ReasonSpace.Representation.Theorem
+
+@[expose] public section
 
 /-! §28. Recover substitution in the alternative roles from answers as subjects. -/
 noncomputable section

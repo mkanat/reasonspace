@@ -1,5 +1,9 @@
-import ReasonSpace.Consequences.Decisions.Certificates
-import ReasonSpace.Consequences.Geometry.Triangle
+module
+
+public import ReasonSpace.Consequences.Decisions.Certificates
+public import ReasonSpace.Consequences.Geometry.Triangle
+
+@[expose] public section
 
 /-! A drawing obtained from T1. Choosing a witness lets later conclusions refer
 to lengths and ranks without requiring a drawing from the Observer. -/

@@ -1,5 +1,9 @@
-import ReasonSpace.Consequences.Constructions.Creation
-import ReasonSpace.Consequences.Constructions.Candidates
+module
+
+public import ReasonSpace.Consequences.Constructions.Creation
+public import ReasonSpace.Consequences.Constructions.Candidates
+
+@[expose] public section
 
 /-! A check of the adaptive search in §35. The program has access to
 label identity, an enumeration and the two legal tie answers only.

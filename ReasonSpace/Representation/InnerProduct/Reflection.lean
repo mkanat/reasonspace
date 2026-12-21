@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.InnerProduct.Extension
+module
+
+public import ReasonSpace.Representation.InnerProduct.Extension
+
+@[expose] public section
 
 /-! §24. The reflection and exchange laws for the extended measure. -/
 namespace ReasonSpace.OrderModel.Ext

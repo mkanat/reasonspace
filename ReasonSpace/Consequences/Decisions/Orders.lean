@@ -1,4 +1,8 @@
-import ReasonSpace.Consequences.Decisions.Model
+module
+
+public import ReasonSpace.Consequences.Decisions.Model
+
+@[expose] public section
 
 /-! T4. Rank an abstract weak order by the sizes of its lower sets.
 Only comparisons of nontrivial unordered pairs are prescribed. -/

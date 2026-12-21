@@ -1,7 +1,11 @@
-import ReasonSpace.Independence.Boundary
-import ReasonSpace.Independence.Costs
-import ReasonSpace.Independence.Orders
-import ReasonSpace.Independence.Skew
+module
+
+public import ReasonSpace.Independence.Boundary
+public import ReasonSpace.Independence.Costs
+public import ReasonSpace.Independence.Orders
+public import ReasonSpace.Independence.Skew
+
+@[expose] public section
 
 /-! §44. Independence of the comparison rules on the fixed language. -/
 namespace ReasonSpace.Paper.Independence

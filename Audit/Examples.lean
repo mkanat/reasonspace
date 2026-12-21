@@ -1,7 +1,12 @@
+module
+
 import ReasonSpace.Consequences.Constructions.Thirds
 import ReasonSpace.Consequences.Constructions.Fractions
 import ReasonSpace.Consequences.Constructions.Dyadic
 import ReasonSpace.Consequences.Decisions.RationalWitness
+meta import ReasonSpace.Consequences.Constructions.FiniteSearch
+meta import ReasonSpace.Consequences.Constructions.Fractions
+meta import ReasonSpace.Consequences.Decisions.RationalWitness
 
 /-! Regression tests for the ruler, one-tie construction and rational checker. -/
 open ReasonSpace ReasonSpace.Paper ReasonSpace.Paper.RationalWitness

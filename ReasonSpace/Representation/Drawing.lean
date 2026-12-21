@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Normed.Affine.AddTorsor
-import ReasonSpace.Foundations.Questions
-import ReasonSpace.Representation.Euclidean
+module
+
+public import Mathlib.Analysis.Normed.Affine.AddTorsor
+public import ReasonSpace.Foundations.Questions
+public import ReasonSpace.Representation.Euclidean
+
+@[expose] public section
 
 /-! §§7, 27. Drawings and their answers. Every injective drawing obeys the laws. -/
 noncomputable section

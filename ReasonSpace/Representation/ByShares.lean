@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Recovery
+module
+
+public import ReasonSpace.Representation.Recovery
+
+@[expose] public section
 
 /-! §26. Construct a drawing from the laws encoded on lists of shares. -/
 noncomputable section

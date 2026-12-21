@@ -1,5 +1,9 @@
-import ReasonSpace.Consequences.Constructions.Creation
-import ReasonSpace.Consequences.Constructions.Candidates
+module
+
+public import ReasonSpace.Consequences.Constructions.Creation
+public import ReasonSpace.Consequences.Constructions.Candidates
+
+@[expose] public section
 
 /-! §36.1. One tie for any rational multiple of an existing unit.
 The description is computed before any drawing is chosen. -/

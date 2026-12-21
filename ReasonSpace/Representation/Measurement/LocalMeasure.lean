@@ -1,5 +1,9 @@
-import ReasonSpace.Representation.Measurement.LocalOrder
-import ReasonSpace.Representation.Measurement.Measure
+module
+
+public import ReasonSpace.Representation.Measurement.LocalOrder
+public import ReasonSpace.Representation.Measurement.Measure
+
+@[expose] public section
 
 /-! §§20 and 22. Stability and the numerical measure at one full base. -/
 noncomputable section

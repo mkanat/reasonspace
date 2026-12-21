@@ -1,6 +1,10 @@
-import Mathlib.Algebra.Group.Basic
-import Mathlib.Order.Basic
-import Mathlib.Tactic.Abel
+module
+
+public import Mathlib.Algebra.Group.Basic
+public import Mathlib.Order.Basic
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 
 /-! §§19–22. Properties of the derived order from which the measurement is proved. -/
 namespace ReasonSpace

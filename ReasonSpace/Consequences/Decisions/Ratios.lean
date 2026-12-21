@@ -1,5 +1,9 @@
-import ReasonSpace.Representation.Theorem
-import ReasonSpace.Consequences.Decisions.Rigidity
+module
+
+public import ReasonSpace.Representation.Theorem
+public import ReasonSpace.Consequences.Decisions.Rigidity
+
+@[expose] public section
 
 /-! §28. Two drawings of the same answers give the same ratios and isometric
 normalized spans. -/

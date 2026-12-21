@@ -1,4 +1,8 @@
-import ReasonSpace.Independence.Criteria
+module
+
+public import ReasonSpace.Independence.Criteria
+
+@[expose] public section
 
 /-! Common legal tests over three labels. All the rules below still range
 over arbitrary finite descriptions, including arbitrarily deep Collections. -/

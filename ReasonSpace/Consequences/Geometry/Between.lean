@@ -1,6 +1,10 @@
-import ReasonSpace.Foundations.Core
-import ReasonSpace.Representation.Euclidean
-import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
+module
+
+public import ReasonSpace.Foundations.Core
+public import ReasonSpace.Representation.Euclidean
+public import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
+
+@[expose] public section
 
 namespace ReasonSpace
 open scoped RealInnerProductSpace

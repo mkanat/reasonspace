@@ -1,5 +1,9 @@
-import ReasonSpace.Foundations.Formation
-import ReasonSpace.Consequences.Constructions.Recipes
+module
+
+public import ReasonSpace.Foundations.Formation
+public import ReasonSpace.Consequences.Constructions.Recipes
+
+@[expose] public section
 
 /-! §§34 and 36. A construction can use a smaller family of questions
 while each extension preserves the full system of answers. -/

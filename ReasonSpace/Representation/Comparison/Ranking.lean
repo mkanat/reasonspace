@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Comparison.Addition
+module
+
+public import ReasonSpace.Representation.Comparison.Addition
+
+@[expose] public section
 
 /-! §§16 and 19. The ranking of changes at a full base and its null subgroup. -/
 noncomputable section

@@ -1,8 +1,6 @@
 name = "reasonSpace"
 defaultTargets = ["ReasonSpace"]
 testDriver = "Audit"
-# These libraries use traditional imports throughout their public proofs.
-allowNonModules = true
 
 [leanOptions]
 autoImplicit = false
@@ -24,3 +22,9 @@ text = true
 [[lean_lib]]
 name = "Audit"
 needs = ["proof-index"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

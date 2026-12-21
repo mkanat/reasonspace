@@ -1,3 +1,5 @@
+module
+
 import ReasonSpace.Language.Comparisons
 
 /-! Check the public premises directly, without importing the numerical proof. -/

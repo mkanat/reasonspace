@@ -1,4 +1,8 @@
-import ReasonSpace.Foundations.Shares
+module
+
+public import ReasonSpace.Foundations.Shares
+
+@[expose] public section
 
 /-! §8. Collection formation from distinct participants. -/
 namespace ReasonSpace.Paper

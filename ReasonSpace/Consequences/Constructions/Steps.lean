@@ -1,7 +1,11 @@
-import ReasonSpace.Consequences.Constructions.Collections
-import ReasonSpace.Consequences.Constructions.FiniteSearch
-import ReasonSpace.Consequences.Constructions.Dimensions
-import ReasonSpace.Consequences.Constructions.Fractions
+module
+
+public import ReasonSpace.Consequences.Constructions.Collections
+public import ReasonSpace.Consequences.Constructions.FiniteSearch
+public import ReasonSpace.Consequences.Constructions.Dimensions
+public import ReasonSpace.Consequences.Constructions.Fractions
+
+@[expose] public section
 
 /-! §§34–36. Start with any completion of the current record.
 A requested position can already be occupied. -/

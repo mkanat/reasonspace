@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Comparison.Slots
+module
+
+public import ReasonSpace.Representation.Comparison.Slots
+
+@[expose] public section
 
 /-! §16. Separate scaling of the answer `R_P(z,u)` at a full subject. -/
 noncomputable section

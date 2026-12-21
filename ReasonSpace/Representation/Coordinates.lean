@@ -1,6 +1,10 @@
-import ReasonSpace.Representation.Measurement.CommonOrder
-import ReasonSpace.Representation.Drawing
-import ReasonSpace.Representation.InnerProduct.Inner
+module
+
+public import ReasonSpace.Representation.Measurement.CommonOrder
+public import ReasonSpace.Representation.Drawing
+public import ReasonSpace.Representation.InnerProduct.Inner
+
+@[expose] public section
 
 /-! The analytic part uses the recovered order on the quotient, never
 an assumed order on pairs. Coordinates appear only in the output. -/

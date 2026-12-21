@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Coordinates
+module
+
+public import ReasonSpace.Representation.Coordinates
+
+@[expose] public section
 
 /-! §23. Recovery when one or both alternatives have full support. -/
 noncomputable section

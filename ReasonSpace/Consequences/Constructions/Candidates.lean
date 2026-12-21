@@ -1,4 +1,8 @@
-import Mathlib.Data.Fintype.Card
+module
+
+public import Mathlib.Data.Fintype.Card
+
+@[expose] public section
 
 /-! The labels a search may query: every listed label except the two endpoints.
 The fraction search and the bisection and extension searches share this count. -/

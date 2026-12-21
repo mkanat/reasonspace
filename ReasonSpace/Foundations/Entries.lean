@@ -1,4 +1,8 @@
-import ReasonSpace.Foundations.Questions
+module
+
+public import ReasonSpace.Foundations.Questions
+
+@[expose] public section
 
 /-! §5. Records: finite lists of decisions about permissible questions. -/
 namespace ReasonSpace.Paper

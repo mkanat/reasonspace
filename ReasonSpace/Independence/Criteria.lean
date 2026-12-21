@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Drawing
+module
+
+public import ReasonSpace.Representation.Drawing
+
+@[expose] public section
 
 /-! Independence on the fixed language of §8. Each countermodel assigns
 the two weak bits on all finite expressions over the same three labels. -/

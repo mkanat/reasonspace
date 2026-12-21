@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Measurement.Measure
+module
+
+public import ReasonSpace.Representation.Measurement.Measure
+
+@[expose] public section
 
 /-! §24. Integer codes of rational lists and the measure read through them. -/
 noncomputable section

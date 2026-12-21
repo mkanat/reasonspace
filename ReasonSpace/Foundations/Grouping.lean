@@ -1,5 +1,9 @@
-import ReasonSpace.Foundations.Shares
-import Mathlib.Data.Multiset.AddSub
+module
+
+public import ReasonSpace.Foundations.Shares
+public import Mathlib.Data.Multiset.AddSub
+
+@[expose] public section
 
 /-! §13. Any grouping operation gives descriptions with equal shares the same effect. -/
 noncomputable section

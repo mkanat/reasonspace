@@ -1,5 +1,9 @@
-import ReasonSpace.Consequences.Decisions.Ratios
-import Mathlib.Geometry.Euclidean.Volume.MeasureSimplex
+module
+
+public import ReasonSpace.Consequences.Decisions.Ratios
+public import Mathlib.Geometry.Euclidean.Volume.MeasureSimplex
+
+@[expose] public section
 
 /-! Paper §52. Measure figures in the representation, using the same unit in
 each drawing. Only the selected vertex labels belong to the Observer's input. -/

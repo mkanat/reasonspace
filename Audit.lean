@@ -1,4 +1,90 @@
-import ReasonSpace
+module
+
+-- The audit needs private declarations and theorem bodies from every proof module.
+import all ReasonSpace
+import all ReasonSpace.Consequences.Constructions.Adjoin
+import all ReasonSpace.Consequences.Constructions.Candidates
+import all ReasonSpace.Consequences.Constructions.Collections
+import all ReasonSpace.Consequences.Constructions.Continuation
+import all ReasonSpace.Consequences.Constructions.Creation
+import all ReasonSpace.Consequences.Constructions.Dimensions
+import all ReasonSpace.Consequences.Constructions.Dyadic
+import all ReasonSpace.Consequences.Constructions.FiniteSearch
+import all ReasonSpace.Consequences.Constructions.Fractions
+import all ReasonSpace.Consequences.Constructions.Frames
+import all ReasonSpace.Consequences.Constructions.Grid
+import all ReasonSpace.Consequences.Constructions.Programs
+import all ReasonSpace.Consequences.Constructions.Recipes
+import all ReasonSpace.Consequences.Constructions.Steps
+import all ReasonSpace.Consequences.Constructions.Thirds
+import all ReasonSpace.Consequences.Decisions.Certificates
+import all ReasonSpace.Consequences.Decisions.Comparisons
+import all ReasonSpace.Consequences.Decisions.Distinguishability
+import all ReasonSpace.Consequences.Decisions.Model
+import all ReasonSpace.Consequences.Decisions.Orders
+import all ReasonSpace.Consequences.Decisions.Ranks
+import all ReasonSpace.Consequences.Decisions.RationalWitness
+import all ReasonSpace.Consequences.Decisions.Ratios
+import all ReasonSpace.Consequences.Decisions.Records
+import all ReasonSpace.Consequences.Decisions.Rigidity
+import all ReasonSpace.Consequences.Geometry.Axes
+import all ReasonSpace.Consequences.Geometry.Between
+import all ReasonSpace.Consequences.Geometry.CommonNotions
+import all ReasonSpace.Consequences.Geometry.Cross
+import all ReasonSpace.Consequences.Geometry.Diamond
+import all ReasonSpace.Consequences.Geometry.Identities
+import all ReasonSpace.Consequences.Geometry.Illustrations
+import all ReasonSpace.Consequences.Geometry.Lines
+import all ReasonSpace.Consequences.Geometry.Magnitudes
+import all ReasonSpace.Consequences.Geometry.Square
+import all ReasonSpace.Consequences.Geometry.Straight
+import all ReasonSpace.Consequences.Geometry.Triangle
+import all ReasonSpace.Foundations.Core
+import all ReasonSpace.Foundations.Encoding
+import all ReasonSpace.Foundations.Entries
+import all ReasonSpace.Foundations.Formation
+import all ReasonSpace.Foundations.Grouping
+import all ReasonSpace.Foundations.Questions
+import all ReasonSpace.Foundations.Regrouping
+import all ReasonSpace.Foundations.Shares
+import all ReasonSpace.Independence.Boundary
+import all ReasonSpace.Independence.Costs
+import all ReasonSpace.Independence.Criteria
+import all ReasonSpace.Independence.Orders
+import all ReasonSpace.Independence.Skew
+import all ReasonSpace.Independence.Theorem
+import all ReasonSpace.Independence.Three
+import all ReasonSpace.Language.Comparisons
+import all ReasonSpace.Language.Descriptions
+import all ReasonSpace.Representation.Boundary
+import all ReasonSpace.Representation.ByShares
+import all ReasonSpace.Representation.Comparison.Addition
+import all ReasonSpace.Representation.Comparison.Direction
+import all ReasonSpace.Representation.Comparison.LocalSign
+import all ReasonSpace.Representation.Comparison.Move
+import all ReasonSpace.Representation.Comparison.Ranking
+import all ReasonSpace.Representation.Comparison.Ray
+import all ReasonSpace.Representation.Comparison.Reduction
+import all ReasonSpace.Representation.Comparison.Shifts
+import all ReasonSpace.Representation.Comparison.Slots
+import all ReasonSpace.Representation.Coordinates
+import all ReasonSpace.Representation.Drawing
+import all ReasonSpace.Representation.Euclidean
+import all ReasonSpace.Representation.InnerProduct.Coefficients
+import all ReasonSpace.Representation.InnerProduct.Extension
+import all ReasonSpace.Representation.InnerProduct.Inner
+import all ReasonSpace.Representation.InnerProduct.Plane
+import all ReasonSpace.Representation.InnerProduct.Reflection
+import all ReasonSpace.Representation.Measurement.CommonOrder
+import all ReasonSpace.Representation.Measurement.LocalMeasure
+import all ReasonSpace.Representation.Measurement.LocalOrder
+import all ReasonSpace.Representation.Measurement.Measure
+import all ReasonSpace.Representation.Measurement.OrderModel
+import all ReasonSpace.Representation.Measurement.SignLaw
+import all ReasonSpace.Representation.Measurement.Signs
+import all ReasonSpace.Representation.Measurement.Stability
+import all ReasonSpace.Representation.Recovery
+import all ReasonSpace.Representation.Theorem
 import Audit.Language
 import Audit.Assumptions
 import Audit.Conclusions
@@ -177,7 +263,7 @@ run_cmd do
   logInfo m!"Checked {checked.size} declarations in ReasonSpace modules against the standard Lean foundations."
 
 -- Check imports even when no declaration from the imported file is used.
-private def proofLayer (m : Name) : Lean.Elab.Command.CommandElabM Nat := do
+private meta def proofLayer (m : Name) : Lean.Elab.Command.CommandElabM Nat := do
   if (`ReasonSpace.Language).isPrefixOf m then return 0
   if (`ReasonSpace.Foundations).isPrefixOf m then return 1
   if (`ReasonSpace.Representation).isPrefixOf m then return 2

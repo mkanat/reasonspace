@@ -1,4 +1,8 @@
-import ReasonSpace.Independence.Three
+module
+
+public import ReasonSpace.Independence.Three
+
+@[expose] public section
 
 /-! Two orders on the same pair of squared coordinate differences. -/
 noncomputable section

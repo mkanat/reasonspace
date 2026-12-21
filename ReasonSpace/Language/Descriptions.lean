@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 /-! §§3 and 8. Finite descriptions over the existing labels. -/
 namespace ReasonSpace
 universe u v

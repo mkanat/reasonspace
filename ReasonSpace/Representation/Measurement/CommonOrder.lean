@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Measurement.LocalMeasure
+module
+
+public import ReasonSpace.Representation.Measurement.LocalMeasure
+
+@[expose] public section
 
 /-! §21. The ranking of changes is independent of the full base. -/
 noncomputable section

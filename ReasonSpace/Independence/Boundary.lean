@@ -1,4 +1,8 @@
-import ReasonSpace.Independence.Three
+module
+
+public import ReasonSpace.Independence.Three
+
+@[expose] public section
 
 /-! Separation and the convention for bits outside the domain. -/
 noncomputable section

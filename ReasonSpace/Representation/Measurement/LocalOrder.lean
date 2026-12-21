@@ -1,5 +1,9 @@
-import ReasonSpace.Representation.Comparison.Ranking
-import ReasonSpace.Representation.Measurement.OrderModel
+module
+
+public import ReasonSpace.Representation.Comparison.Ranking
+public import ReasonSpace.Representation.Measurement.OrderModel
+
+@[expose] public section
 
 /-! §19. The derived order on changes modulo the null subgroup at a full base. -/
 noncomputable section

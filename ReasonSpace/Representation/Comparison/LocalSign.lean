@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Comparison.Reduction
+module
+
+public import ReasonSpace.Representation.Comparison.Reduction
+
+@[expose] public section
 
 /-! §16. The sign `F_P(z,u)` obtained by scaling the two arguments separately. -/
 noncomputable section

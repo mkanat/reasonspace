@@ -1,6 +1,10 @@
-import ReasonSpace.Consequences.Constructions.Adjoin
-import ReasonSpace.Consequences.Constructions.Recipes
-import ReasonSpace.Consequences.Geometry.Cross
+module
+
+public import ReasonSpace.Consequences.Constructions.Adjoin
+public import ReasonSpace.Consequences.Constructions.Recipes
+public import ReasonSpace.Consequences.Geometry.Cross
+
+@[expose] public section
 
 /-! T7. A frame records answers about existing labels, with b the center
 and bu the unit. Each pair of axes needs just one bisector decision. -/

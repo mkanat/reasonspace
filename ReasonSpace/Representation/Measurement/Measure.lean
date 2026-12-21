@@ -1,5 +1,9 @@
-import ReasonSpace.Representation.Measurement.Stability
-import Mathlib.Analysis.InnerProductSpace.Convex
+module
+
+public import ReasonSpace.Representation.Measurement.Stability
+public import Mathlib.Analysis.InnerProductSpace.Convex
+
+@[expose] public section
 
 /-! §22. The numerical measure of a change in units of a chosen change. -/
 noncomputable section

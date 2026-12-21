@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Comparison.Move
+module
+
+public import ReasonSpace.Representation.Comparison.Move
+
+@[expose] public section
 
 /-! §§18–19. Addition of signs and the diagonal sign of a null change. -/
 noncomputable section

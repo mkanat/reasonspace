@@ -1,6 +1,10 @@
-import ReasonSpace.Language.Comparisons
-import ReasonSpace.Foundations.Regrouping
-import ReasonSpace.Foundations.Questions
+module
+
+public import ReasonSpace.Language.Comparisons
+public import ReasonSpace.Foundations.Regrouping
+public import ReasonSpace.Foundations.Questions
+
+@[expose] public section
 
 /-! §§8–9. Translate between answers on finite descriptions and answers on lists
 of shares. Each translation inverts the other on the entire answer relation. -/

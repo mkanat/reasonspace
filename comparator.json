@@ -1,0 +1,9 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ReasonSpace.Paper.representationIff",
+    "ReasonSpace.Paper.globalOrder"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

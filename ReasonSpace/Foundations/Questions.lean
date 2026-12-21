@@ -1,4 +1,8 @@
-import ReasonSpace.Foundations.Shares
+module
+
+public import ReasonSpace.Foundations.Shares
+
+@[expose] public section
 
 /-! §§3–9. A single weak predicate records the three answers on the
 permitted domain. Off that domain neither direction holds. -/

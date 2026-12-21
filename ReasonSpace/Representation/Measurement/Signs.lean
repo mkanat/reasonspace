@@ -1,5 +1,9 @@
-import ReasonSpace.Representation.Measurement.OrderModel
-import Mathlib.Tactic.Module
+module
+
+public import ReasonSpace.Representation.Measurement.OrderModel
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-! §19. Signs in an abstract derived order. -/
 namespace ReasonSpace.OrderModel

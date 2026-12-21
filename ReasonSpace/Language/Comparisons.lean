@@ -1,4 +1,8 @@
-import ReasonSpace.Language.Descriptions
+module
+
+public import ReasonSpace.Language.Descriptions
+
+@[expose] public section
 
 /-! §§4, 8 and 9. The premises of Euclidean representation.
 A description names a participant. Regrouping changes only its name. -/

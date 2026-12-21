@@ -1,4 +1,8 @@
-import ReasonSpace.Consequences.Constructions.Steps
+module
+
+public import ReasonSpace.Consequences.Constructions.Steps
+
+@[expose] public section
 
 /-! §36. Use the same candidate enumeration as bisection, with a different
 pair of tie tests. The Observer only needs identities and the two answers. -/

@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Normed.Affine.Convex
-import ReasonSpace.Consequences.Geometry.Straight
-import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+module
+
+public import Mathlib.Analysis.Normed.Affine.Convex
+public import ReasonSpace.Consequences.Geometry.Straight
+public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+
+@[expose] public section
 
 /-! §§32–37. Straightness and the dimensional step in a representation. -/
 noncomputable section

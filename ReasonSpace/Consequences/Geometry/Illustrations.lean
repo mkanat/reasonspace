@@ -1,5 +1,9 @@
-import ReasonSpace.Representation.Euclidean
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import ReasonSpace.Representation.Euclidean
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
 
 /-! §§31, 33 and 39–40. Numerical witnesses for the distinctions in
 the figures. All squared distances are exact. -/

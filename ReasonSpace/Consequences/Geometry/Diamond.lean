@@ -1,5 +1,9 @@
-import ReasonSpace.Consequences.Geometry.Illustrations
-import ReasonSpace.Consequences.Decisions.Comparisons
+module
+
+public import ReasonSpace.Consequences.Geometry.Illustrations
+public import ReasonSpace.Consequences.Decisions.Comparisons
+
+@[expose] public section
 
 /-! §31. Measure both affine spans from A and realize the two answers to
 the same legal Collection question in complete systems. -/

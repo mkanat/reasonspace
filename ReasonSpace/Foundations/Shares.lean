@@ -1,8 +1,12 @@
-import ReasonSpace.Foundations.Core
-import Mathlib.Tactic.Module
-import Mathlib.Basic.Real.Basic
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Algebra.BigOperators.Field
+module
+
+public import ReasonSpace.Foundations.Core
+public import Mathlib.Tactic.Module
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Algebra.BigOperators.Field
+
+@[expose] public section
 
 /-! Finite descriptions. Real entries are only a convenient way of storing
 counts with a common power-of-two denominator. -/

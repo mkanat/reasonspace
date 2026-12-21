@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.InnerProduct.Reflection
+module
+
+public import ReasonSpace.Representation.InnerProduct.Reflection
+
+@[expose] public section
 
 /-! §25. The parallelogram identity on a plane.
 The seminorm may have a kernel. All arguments precede the quotient. -/

@@ -1,6 +1,10 @@
-import Mathlib.Analysis.InnerProductSpace.Convex
-import Mathlib.Analysis.Normed.Affine.AddTorsor
-import Mathlib.Tactic.Module
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Convex
+public import Mathlib.Analysis.Normed.Affine.AddTorsor
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-! Midpoint and distance identities in a real inner product space. -/
 noncomputable section

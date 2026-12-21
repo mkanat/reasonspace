@@ -1,5 +1,9 @@
-import ReasonSpace.Language.Descriptions
-import Mathlib.Tactic.TypeStar
+module
+
+public import ReasonSpace.Language.Descriptions
+public import Mathlib.Tactic.TypeStar
+
+@[expose] public section
 
 /-! §8. The algebra used to prove the regrouping criterion. -/
 namespace ReasonSpace

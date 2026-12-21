@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Comparison.Direction
+module
+
+public import ReasonSpace.Representation.Comparison.Direction
+
+@[expose] public section
 
 /-! §§14 and 16. Reflection conditions and substitution of tied alternatives at a full subject. -/
 noncomputable section

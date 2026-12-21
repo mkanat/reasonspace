@@ -1,4 +1,8 @@
-import ReasonSpace.Consequences.Constructions.Creation
+module
+
+public import ReasonSpace.Consequences.Constructions.Creation
+
+@[expose] public section
 
 /-! §§35, 41–43. Points reached by bisection and extension, which are exactly the
 equations tested in §33, grid points of a frame and their distances, dyadic

@@ -1,4 +1,8 @@
-import ReasonSpace.Consequences.Decisions.Records
+module
+
+public import ReasonSpace.Consequences.Decisions.Records
+
+@[expose] public section
 
 /-! §29. Check a supplied rational drawing by exact arithmetic. Inputs are
 finite descriptions, so neither legality nor consistency is assumed. -/

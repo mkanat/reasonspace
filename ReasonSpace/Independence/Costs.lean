@@ -1,4 +1,8 @@
-import ReasonSpace.Independence.Three
+module
+
+public import ReasonSpace.Independence.Three
+
+@[expose] public section
 
 /-! Two ordinary rankings by cost. Taxicab distance loses Agreement.
 Unequal rates in the two directions of a line lose the midpoint tie. -/

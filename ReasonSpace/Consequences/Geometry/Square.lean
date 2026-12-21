@@ -1,5 +1,9 @@
-import ReasonSpace.Consequences.Decisions.Comparisons
-import ReasonSpace.Consequences.Geometry.Axes
+module
+
+public import ReasonSpace.Consequences.Decisions.Comparisons
+public import ReasonSpace.Consequences.Geometry.Axes
+
+@[expose] public section
 
 /-! §§37–40. No ambient dimension bound is needed for the two
 prescriptions of the last corner to be equivalent. -/

@@ -1,5 +1,9 @@
-import ReasonSpace.Consequences.Decisions.Comparisons
-import ReasonSpace.Consequences.Geometry.Between
+module
+
+public import ReasonSpace.Consequences.Decisions.Comparisons
+public import ReasonSpace.Consequences.Geometry.Between
+
+@[expose] public section
 
 /-! §32. The two Collection witnesses can be formed on the given three
 labels, and admit three distinct representatives in every required role. -/

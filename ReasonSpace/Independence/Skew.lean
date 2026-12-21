@@ -1,4 +1,8 @@
-import ReasonSpace.Independence.Three
+module
+
+public import ReasonSpace.Independence.Three
+
+@[expose] public section
 
 /-! Keep the midpoint tie, varying the orientation and sense of comparison. -/
 noncomputable section

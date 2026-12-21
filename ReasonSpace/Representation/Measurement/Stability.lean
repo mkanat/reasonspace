@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Measurement.SignLaw
+module
+
+public import ReasonSpace.Representation.Measurement.SignLaw
+
+@[expose] public section
 
 /-! §20. Stability and the Archimedean bounds. -/
 namespace ReasonSpace

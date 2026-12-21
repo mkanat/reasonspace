@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Boundary
+module
+
+public import ReasonSpace.Representation.Boundary
+
+@[expose] public section
 
 /-! §23. Recovery of every answer. Steps 3–5 treat alternatives without full support. -/
 noncomputable section

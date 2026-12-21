@@ -1,6 +1,10 @@
-import ReasonSpace.Representation.InnerProduct.Plane
-import Mathlib.Analysis.InnerProductSpace.OfNorm
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import ReasonSpace.Representation.InnerProduct.Plane
+public import Mathlib.Analysis.InnerProductSpace.OfNorm
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
 
 /-! §26. The inner product on the quotient by null lists, and its dimension. -/
 namespace ReasonSpace

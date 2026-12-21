@@ -1,4 +1,8 @@
-import ReasonSpace.Consequences.Constructions.Grid
+module
+
+public import ReasonSpace.Consequences.Constructions.Grid
+
+@[expose] public section
 
 /-! §36. The exact expressive power of bisection and reflection on one ruler. -/
 namespace ReasonSpace.Paper

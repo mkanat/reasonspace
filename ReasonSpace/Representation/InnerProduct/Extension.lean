@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.InnerProduct.Coefficients
+module
+
+public import ReasonSpace.Representation.InnerProduct.Coefficients
+
+@[expose] public section
 
 /-! §24. Continuous extension of the recovered measure to real lists. -/
 noncomputable section

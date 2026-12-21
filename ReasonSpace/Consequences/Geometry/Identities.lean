@@ -1,5 +1,9 @@
-import ReasonSpace.Representation.Euclidean
-import Mathlib.Analysis.Convex.StrictConvexBetween
+module
+
+public import ReasonSpace.Representation.Euclidean
+public import Mathlib.Analysis.Convex.StrictConvexBetween
+
+@[expose] public section
 
 noncomputable section
 open scoped RealInnerProductSpace

@@ -1,4 +1,8 @@
-import ReasonSpace.Consequences.Constructions.Frames
+module
+
+public import ReasonSpace.Consequences.Constructions.Frames
+
+@[expose] public section
 
 /-! T7–T8. Retain old decisions while adding both ends of each new ruler. -/
 namespace ReasonSpace.Paper

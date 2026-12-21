@@ -1,4 +1,4 @@
-"""Refresh README references and export indexed declaration locations for the paper."""
+"""Refresh documentation references and export indexed declaration locations for the paper."""
 
 from __future__ import annotations
 
@@ -9,16 +9,16 @@ from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parents[1]
 INDEX = PROJECT / "proof-index.tsv"
-README = PROJECT / "README.md"
+DOCUMENTS = (PROJECT / "README.md", PROJECT / "PROOF.md")
 COMMAND = re.compile(
     r"^(?:@\[[^\]]*\]\s+)?(?:noncomputable )?"
     r"(namespace|end|theorem|lemma|structure|inductive|abbrev|def) ([\w.']+)"
 )
 COMMENT = re.compile(r"/-|-/")
-README_REFERENCE = re.compile(
+DOC_REFERENCE = re.compile(
     r"^\[([\w.']+)\]: ReasonSpace/\S*\.lean#L\d+$", re.MULTILINE
 )
-README_INLINE = re.compile(r"\]\([^)\s]*\.lean#L\d+\)")
+DOC_INLINE = re.compile(r"\]\([^)\s]*\.lean#L\d+\)")
 
 
 def locations(source: Path, names: set[str]) -> dict[str, str]:
@@ -51,20 +51,20 @@ def locations(source: Path, names: set[str]) -> dict[str, str]:
     return found
 
 
-def update_readme(markdown: str) -> str:
-    """Point each README reference definition at its declaration's current line."""
-    if README_INLINE.search(markdown):
+def update_document(markdown: str) -> str:
+    """Point each reference definition at its declaration's current line."""
+    if DOC_INLINE.search(markdown):
         raise SystemExit(
-            "Use a reference link named by declaration for line anchors in the ReasonSpace README"
+            "Use a reference link named by declaration for line anchors in the documentation"
         )
-    names = set(README_REFERENCE.findall(markdown))
+    names = set(DOC_REFERENCE.findall(markdown))
     targets = locations(PROJECT / "ReasonSpace", names)
 
     def replace(match: re.Match[str]) -> str:
         target = targets[match[1]]
         return f"[{match[1]}]: {target}"
 
-    return README_REFERENCE.sub(replace, markdown)
+    return DOC_REFERENCE.sub(replace, markdown)
 
 
 def paper_links() -> dict[str, str]:
@@ -87,10 +87,11 @@ if __name__ == "__main__":
     if "--json" in sys.argv:
         print(json.dumps(links))
     else:
-        original = README.read_text(encoding="utf-8")
-        updated = update_readme(original)
-        if original != updated:
-            if "--check" in sys.argv:
-                raise SystemExit("Run python3 tools/proof_index.py to refresh README links")
-            README.write_text(updated, encoding="utf-8")
-            print("Refreshed README.md")
+        for document in DOCUMENTS:
+            original = document.read_text(encoding="utf-8")
+            updated = update_document(original)
+            if original != updated:
+                if "--check" in sys.argv:
+                    raise SystemExit("Run python3 tools/proof_index.py to refresh documentation links")
+                document.write_text(updated, encoding="utf-8")
+                print(f"Refreshed {document.name}")

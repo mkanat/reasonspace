@@ -1,6 +1,10 @@
-import ReasonSpace.Consequences.Decisions.Comparisons
-import ReasonSpace.Consequences.Geometry.Axes
-import ReasonSpace.Consequences.Constructions.Continuation
+module
+
+public import ReasonSpace.Consequences.Decisions.Comparisons
+public import ReasonSpace.Consequences.Geometry.Axes
+public import ReasonSpace.Consequences.Constructions.Continuation
+
+@[expose] public section
 
 /-! §34. An extension preserves the domain and both answer bits on the
 entire old language. The new label occurs only at the enlarged stage. -/

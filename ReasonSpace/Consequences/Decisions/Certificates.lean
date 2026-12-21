@@ -1,7 +1,11 @@
-import ReasonSpace.Consequences.Decisions.Comparisons
-import ReasonSpace.Consequences.Decisions.Records
-import ReasonSpace.Consequences.Decisions.Ranks
-import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+module
+
+public import ReasonSpace.Consequences.Decisions.Comparisons
+public import ReasonSpace.Consequences.Decisions.Records
+public import ReasonSpace.Consequences.Decisions.Ranks
+public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+
+@[expose] public section
 
 /-! §§14, 28–30. Certificates use the matrix indexed by the existing
 labels. The comparison bits need only be checked on the given entries. -/

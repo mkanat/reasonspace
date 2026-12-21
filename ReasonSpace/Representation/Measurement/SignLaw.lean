@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Measurement.Signs
+module
+
+public import ReasonSpace.Representation.Measurement.Signs
+
+@[expose] public section
 
 /-! §19. Consequences of addition of signs in an abstract derived order. -/
 namespace ReasonSpace.OrderModel

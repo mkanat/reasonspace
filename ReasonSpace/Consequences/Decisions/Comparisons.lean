@@ -1,5 +1,9 @@
-import ReasonSpace.Consequences.Decisions.Ratios
-import ReasonSpace.Consequences.Geometry.Identities
+module
+
+public import ReasonSpace.Consequences.Decisions.Ratios
+public import ReasonSpace.Consequences.Geometry.Identities
+
+@[expose] public section
 
 /-! §33 (paper §§12–14). Ties, strict preferences and the midpoint decisions, read in a drawing. -/
 noncomputable section

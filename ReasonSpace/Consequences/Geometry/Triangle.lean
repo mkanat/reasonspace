@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Convex.StrictConvexBetween
-import ReasonSpace.Consequences.Geometry.Lines
+module
+
+public import Mathlib.Analysis.Convex.StrictConvexBetween
+public import ReasonSpace.Consequences.Geometry.Lines
+
+@[expose] public section
 
 /-! The equality case of the triangle inequality, in the language of paper §44. -/
 noncomputable section

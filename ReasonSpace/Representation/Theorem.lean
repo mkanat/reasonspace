@@ -1,5 +1,9 @@
-import ReasonSpace.Foundations.Encoding
-import ReasonSpace.Representation.ByShares
+module
+
+public import ReasonSpace.Foundations.Encoding
+public import ReasonSpace.Representation.ByShares
+
+@[expose] public section
 
 /-! §10. The Euclidean Representation Theorem on finite descriptions.
 The two directions meet at `euclideanRepresentation`. -/

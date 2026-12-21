@@ -1,4 +1,8 @@
-import ReasonSpace.Foundations.Grouping
+module
+
+public import ReasonSpace.Foundations.Grouping
+
+@[expose] public section
 
 /-! §8. The finite rewrites of descriptions identify exactly those descriptions
 with the same shares. Every valid list comes from a legal description. -/

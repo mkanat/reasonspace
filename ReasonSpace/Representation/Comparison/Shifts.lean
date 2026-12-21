@@ -1,4 +1,8 @@
-import ReasonSpace.Foundations.Questions
+module
+
+public import ReasonSpace.Foundations.Questions
+
+@[expose] public section
 
 /-! §13. Changes between lists and small shifts of a full list. -/
 noncomputable section

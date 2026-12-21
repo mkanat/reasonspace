@@ -1,4 +1,8 @@
-import ReasonSpace.Consequences.Decisions.Model
+module
+
+public import ReasonSpace.Consequences.Decisions.Model
+
+@[expose] public section
 
 /-! Euclid's five Common Notions for lengths in the drawing supplied by T1. -/
 noncomputable section

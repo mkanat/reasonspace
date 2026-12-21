@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Comparison.Shifts
+module
+
+public import ReasonSpace.Representation.Comparison.Shifts
+
+@[expose] public section
 
 /-! §15. Halving the subject toward the mean of the alternatives. -/
 noncomputable section

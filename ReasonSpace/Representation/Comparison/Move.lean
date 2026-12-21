@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Comparison.LocalSign
+module
+
+public import ReasonSpace.Representation.Comparison.LocalSign
+
+@[expose] public section
 
 /-! §17. Invariance of the sign under shifts of the subject along either argument. -/
 noncomputable section

@@ -1,4 +1,8 @@
-import ReasonSpace.Consequences.Constructions.Grid
+module
+
+public import ReasonSpace.Consequences.Constructions.Grid
+
+@[expose] public section
 
 /-! Increasing the rank and adding an axis. -/
 noncomputable section

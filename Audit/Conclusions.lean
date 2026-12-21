@@ -1,3 +1,5 @@
+module
+
 import ReasonSpace.Consequences.Decisions.Certificates
 import ReasonSpace.Consequences.Constructions.Creation
 import ReasonSpace.Consequences.Constructions.Dimensions

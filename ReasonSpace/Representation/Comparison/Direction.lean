@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Comparison.Ray
+module
+
+public import ReasonSpace.Representation.Comparison.Ray
+
+@[expose] public section
 
 /-! §15. Constancy of an answer along a ray of subjects. -/
 noncomputable section

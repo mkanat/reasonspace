@@ -1,5 +1,9 @@
-import ReasonSpace.Consequences.Geometry.Identities
-import Mathlib.Analysis.InnerProductSpace.ProdL2
+module
+
+public import ReasonSpace.Consequences.Geometry.Identities
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
+
+@[expose] public section
 
 noncomputable section
 namespace ReasonSpace

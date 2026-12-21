@@ -1,4 +1,8 @@
-import ReasonSpace.Representation.Euclidean
+module
+
+public import ReasonSpace.Representation.Euclidean
+
+@[expose] public section
 
 /-! §34. Drawing a fresh label at an unoccupied point. -/
 namespace ReasonSpace

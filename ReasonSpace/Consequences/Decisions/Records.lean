@@ -1,7 +1,11 @@
-import ReasonSpace.Foundations.Entries
-import ReasonSpace.Representation.Theorem
-import Mathlib.Analysis.InnerProductSpace.GramMatrix
-import Mathlib.Analysis.Matrix.Order
+module
+
+public import ReasonSpace.Foundations.Entries
+public import ReasonSpace.Representation.Theorem
+public import Mathlib.Analysis.InnerProductSpace.GramMatrix
+public import Mathlib.Analysis.Matrix.Order
+
+@[expose] public section
 
 /-! §29. Finite records and the drawings that realize them. -/
 

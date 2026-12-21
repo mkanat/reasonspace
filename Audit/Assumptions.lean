@@ -1,3 +1,5 @@
+module
+
 import ReasonSpace.Language.Comparisons
 import ReasonSpace.Foundations.Formation
 import ReasonSpace.Foundations.Regrouping

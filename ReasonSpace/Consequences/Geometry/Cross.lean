@@ -1,5 +1,9 @@
-import ReasonSpace.Consequences.Decisions.Model
-import ReasonSpace.Consequences.Geometry.Square
+module
+
+public import ReasonSpace.Consequences.Decisions.Model
+public import ReasonSpace.Consequences.Geometry.Square
+
+@[expose] public section
 
 /-! T6, §§37–40. The hypotheses of the square test are decisions from
 §§12 and 14 of the main paper. The scale and angle are derived here. -/

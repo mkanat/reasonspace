@@ -1,5 +1,9 @@
-import ReasonSpace.Consequences.Constructions.Grid
-import ReasonSpace.Consequences.Constructions.FiniteSearch
+module
+
+public import ReasonSpace.Consequences.Constructions.Grid
+public import ReasonSpace.Consequences.Constructions.FiniteSearch
+
+@[expose] public section
 
 /-! A recipe is realized by a finite history. Each step has a new label,
 a completion extending every old answer, and the two legal decisions.

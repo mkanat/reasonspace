@@ -1,4 +1,8 @@
-import ReasonSpace.Consequences.Constructions.Steps
+module
+
+public import ReasonSpace.Consequences.Constructions.Steps
+
+@[expose] public section
 
 /-! §§34–35, 41. Compile the ruler and grid directly from labels and integer
 instructions. Drawing coordinates occur only in the correctness proofs. -/
