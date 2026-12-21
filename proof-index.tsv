@@ -157,9 +157,4 @@ unique reuse or creation	ReasonSpace.Paper.Fraction.possible
 candidate count	ReasonSpace.Paper.FiniteSearch.candidate_count
 fraction search	ReasonSpace.Paper.Fraction.search
 search correctness	ReasonSpace.Paper.Fraction.search_correct
-Four golden ratio ties	ReasonSpace.Paper.Golden.Four
-forced vectors	ReasonSpace.Paper.Golden.Four.vectors
-distance to the Collection	ReasonSpace.Paper.Golden.Four.distance
-triangle side ratio	ReasonSpace.Paper.Golden.Four.triangle
-coordinates satisfying the ties	ReasonSpace.Paper.Golden.exists_four
 `Laws.Sign`	ReasonSpace.Paper.Laws.Sign

@@ -195,7 +195,7 @@ the result on descriptions.
 
 ## From answers to geometry
 
-The [proof index](https://github.com/mkanat/axioms/blob/3403c487575b4b7f32f680ae05c3d38b8cada3ae/space/formalized.md#lean-proof-index) follows T1–T10. Start
+The [proof index](https://github.com/mkanat/axioms/blob/3403c487575b4b7f32f680ae05c3d38b8cada3ae/space/formalized.md#lean-proof-index) covers T1–T9 in this library. Start
 with the entries there for the statements of the results. A lemma named
 `RepresentsAll.*` works inside a particular drawing. When a result needs lengths
 or dimensions, [`Laws.model`][ReasonSpace.Paper.Laws.model] chooses a drawing
